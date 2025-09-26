@@ -13,13 +13,7 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 npm install
-# Charts
 npm install recharts
-
-# Redux Toolkit + React bindings
 npm install @reduxjs/toolkit react-redux
-
-# Unique IDs
 npm install uuid
-
 npm run dev
