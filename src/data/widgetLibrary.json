@@ -1,0 +1,22 @@
+{
+  "CSPM": [
+    { "id": "lib-1", "name": "CSPM Summary", "text": "CSPM overview", "type": "text" },
+    { "id": "lib-2", "name": "CSPM Trends", "type": "chart" },
+    { "id": "lib-3", "name": "Risk Distribution", "type": "pie" }
+  ],
+  "CWPP": [
+    { "id": "lib-4", "name": "CWPP Usage", "text": "Workload protection usage", "type": "text" },
+    { "id": "lib-5", "name": "CWPP Alerts", "text": "Container/VM alerts", "type": "text" },
+    { "id": "lib-6", "name": "CWPP Trends", "type": "chart" }
+  ],
+  "Image": [
+    { "id": "lib-7", "name": "Image Vulnerabilities", "text": "Image scan summary", "type": "text" },
+    { "id": "lib-8", "name": "Image Compliance", "text": "Policy compliance status", "type": "text" },
+    { "id": "lib-9", "name": "Image Risk Distribution", "type": "pie" }
+  ],
+  "Ticket": [
+    { "id": "lib-10", "name": "Open Tickets", "text": "Unresolved tickets", "type": "text" },
+    { "id": "lib-11", "name": "Closed Tickets", "text": "Resolved ticket history", "type": "text" },
+    { "id": "lib-12", "name": "Ticket Trends", "type": "chart" }
+  ]
+}

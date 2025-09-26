@@ -1,0 +1,95 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        { "id": "w-1", "name": "Summary", "text": "Summary metrics on CSPM." },
+        { "id": "w-2", "name": "Top Issues", "text": "List of top issues." },
+        { "id": "w-3", "name": "CSPM Trends", "type": "chart" },
+        { "id": "w-4", "name": "Risk Distribution", "type": "pie" }
+      ]
+    },
+    {
+      "id": "cat-2",
+      "name": "Security Overview",
+      "widgets": [
+        { "id": "w-5", "name": "Open Alerts", "text": "Number of open alerts." },
+        { "id": "w-6", "name": "Compliance", "text": "Compliance status." },
+        { "id": "w-7", "name": "Threat Trends", "type": "chart" }
+      ]
+    },
+    {
+      "id": "cat-3",
+      "name": "Cloud Infrastructure",
+      "widgets": [
+        { "id": "w-8", "name": "VM Usage", "text": "Virtual machines usage breakdown." },
+        { "id": "w-9", "name": "Network Traffic", "type": "chart" },
+        { "id": "w-10", "name": "Storage Consumption", "text": "Used vs free storage." }
+      ]
+    },
+    {
+      "id": "cat-4",
+      "name": "User Activity",
+      "widgets": [
+        { "id": "w-11", "name": "Login Attempts", "text": "Successful vs failed logins." },
+        { "id": "w-12", "name": "Geo Distribution", "type": "pie" },
+        { "id": "w-13", "name": "Inactive Users", "text": "Users inactive >90 days." }
+      ]
+    },
+    {
+      "id": "cat-5",
+      "name": "Application Monitoring",
+      "widgets": [
+        { "id": "w-14", "name": "API Usage", "text": "Top APIs accessed by users." },
+        { "id": "w-15", "name": "Response Times", "type": "chart" },
+        { "id": "w-16", "name": "Error Rates", "text": "Recent application errors." }
+      ]
+    },
+    {
+      "id": "cat-6",
+      "name": "Ticket Management",
+      "widgets": [
+        { "id": "w-17", "name": "Open Tickets", "text": "Unresolved tickets." },
+        { "id": "w-18", "name": "Closed Tickets", "text": "Ticket resolution history." },
+        { "id": "w-19", "name": "Ticket Trends", "type": "chart" }
+      ]
+    },
+    {
+      "id": "cat-7",
+      "name": "DevOps Metrics",
+      "widgets": [
+        { "id": "w-20", "name": "Build Success Rate", "text": "Percentage of successful builds." },
+        { "id": "w-21", "name": "Deployment Frequency", "type": "chart" },
+        { "id": "w-22", "name": "Pipeline Failures", "text": "CI/CD pipeline errors." }
+      ]
+    },
+    {
+      "id": "cat-8",
+      "name": "Financial Dashboard",
+      "widgets": [
+        { "id": "w-23", "name": "Revenue Trends", "type": "chart" },
+        { "id": "w-24", "name": "Expenses Breakdown", "type": "pie" },
+        { "id": "w-25", "name": "Profit Margin", "text": "Monthly profit analysis." }
+      ]
+    },
+    {
+      "id": "cat-9",
+      "name": "Customer Insights",
+      "widgets": [
+        { "id": "w-26", "name": "Active Customers", "text": "Number of active customers." },
+        { "id": "w-27", "name": "Feedback Trends", "type": "chart" },
+        { "id": "w-28", "name": "Churn Rate", "text": "Percentage of lost customers." }
+      ]
+    },
+    {
+      "id": "cat-10",
+      "name": "System Health",
+      "widgets": [
+        { "id": "w-29", "name": "CPU Usage", "type": "chart" },
+        { "id": "w-30", "name": "Memory Usage", "type": "chart" },
+        { "id": "w-31", "name": "Service Uptime", "text": "Overall uptime percentage." }
+      ]
+    }
+  ]
+}
